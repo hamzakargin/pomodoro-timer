@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Pomodoro</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>Pomodoro</h1>
+      <p class="mode" id="mode">Focus</p>
+      <div class="dial">
+        <svg viewBox="0 0 120 120">
+          <circle class="track" cx="60" cy="60" r="52" />
+          <circle class="prog" id="prog" cx="60" cy="60" r="52" /></svg
+        ><span class="time" id="time">25:00</span>
+      </div>
+      <div class="btns">
+        <button id="toggle">Start</button><button id="reset" class="ghost">Reset</button>
+      </div>
+      <p class="sessions">Completed sessions: <strong id="count">0</strong></p>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
